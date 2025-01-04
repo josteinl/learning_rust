@@ -10,6 +10,6 @@ fn main() {
         .read_line(&mut temperature)
         .expect("Failed to read line");
     let temperature: f64 = temperature.trim().parse().expect("Please enter a number!");
-    let result = (temperature-32.0) *5.0 / 9.0;
+    let result = (temperature-32.0) * 5.0 / 9.0;
     println!("{temperature} F = {result} C")
 }
